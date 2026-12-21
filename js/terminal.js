@@ -67,7 +67,7 @@
         '\n<span class="d">dica: tem comandos escondidos. ↑↓ navega no histórico, Tab completa.</span>';
     },
     whoami: function () {
-      return '<span class="v">Erickson Queiroz</span> — Analista de Aplicação e Infraestrutura\nDevOps · SRE · AIOps · São Miguel/RN\n+5 anos em TI. Transformo trabalho manual em automação\nobservável, com Python, Docker, Kubernetes e IA local.';
+      return '<span class="v">Erickson Queiroz</span> — Analista de Aplicação e Infraestrutura\nAutomação · DevOps · SRE · IA · São Miguel/RN\n+5 anos em TI. Transformo trabalho manual em automação\nobservável, com Python, Docker, Kubernetes e IA local.';
     },
     projetos: function () {
       setTimeout(function () { go('projetos'); }, 900);
