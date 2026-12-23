@@ -177,7 +177,7 @@
     var pxl = m - 66; r(pxl, y - 50, 3, 52, '#6B4A32'); r(pxl - 5, y - 47, 13, 2, '#6B4A32'); for (i = 0; i <= 26; i++) r(pxl + 3 + i, y - 46 + i * .55 + Math.sin(i / 26 * Math.PI) * 5, 1, 1, '#0F172A'); i = (t / 40) % 27; r(pxl + 3 + i, y - 46 + i * .55 + Math.sin(i / 26 * Math.PI) * 5, 2, 1, '#22D3EE');
     mandacaru(m + 92, y0 + 14, 38, s.n); mandacaru(m - 104, y0 + 16, 46, s.n); mandacaru(m + 132, y0 + 8, 28, s.n); mandacaru(m - 160, y0 + 8, 26, s.n); mandacaru(m + 176, y0 + 18, 48, s.n);
     if (W <= 760) mandacaru(m - 40, y0 + 20, 30, s.n);
-    if (window.Boneco) { x = m + (W > 760 ? 46 : 16); r(x + 6, ph - 5, 28, 2, 'rgba(0,0,0,.28)'); var ola = (t / 1000) % 6 < 2.4; window.Boneco.draw(g, x, ph - 66, { arms: ola ? (Math.sin(t / 130) > 0 ? 'wave1' : 'wave2') : 'down', eyes: ola ? 'happy' : (t % 3800) < 130 ? 'closed' : 'open', mouth: ola ? 'open' : 'smile', bob: reduce ? 0 : -(Math.floor(t / 700) % 2) }); }
+    if (window.Boneco) { x = Math.min(m + (W > 760 ? 46 : 16), pw - 44); r(x + 6, ph - 5, 28, 2, 'rgba(0,0,0,.28)'); var ola = (t / 1000) % 6 < 2.4; window.Boneco.draw(g, x, ph - 66, { arms: ola ? (Math.sin(t / 130) > 0 ? 'wave1' : 'wave2') : 'down', eyes: ola ? 'happy' : (t % 3800) < 130 ? 'closed' : 'open', mouth: ola ? 'open' : 'smile', bob: reduce ? 0 : -(Math.floor(t / 700) % 2) }); }
     if (s.n) for (i = 0; i < 7; i++) if (Math.sin(t / 400 + i * 1.9) > .2) r(m - 70 + i * 24 + Math.sin(t / 900 + i) * 5, y0 - 4 + Math.cos(t / 700 + i) * 6 + i % 3 * 5, 1, 1, '#D9F99D');
   }
   function screen(x, y, w, h, kind, t) {
