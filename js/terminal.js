@@ -62,7 +62,7 @@
       return '<span class="v">comandos disponíveis</span>\n' + [
         ['whoami', 'quem sou eu'], ['projetos', 'o que eu coloquei em produção'], ['stack', 'ferramentas do dia a dia'],
         ['carreira', 'a jornada, nível por nível'], ['contato', 'bora conversar'], ['curriculo', 'baixar meu currículo (PDF)'],
-        ['plantao', 'jogar o minigame do NOC'], ['neofetch', 'info do sistema'], ['mascote', 'mostrar/esconder o mini-Erickson'], ['clear', 'limpar a tela']
+        ['caos', 'derrubar um servidor no Atlas ao vivo'], ['plantao', 'jogar o minigame do NOC'], ['neofetch', 'info do sistema'], ['mascote', 'mostrar/esconder o mini-Erickson'], ['clear', 'limpar a tela']
       ].map(function (c) { return '  <span class="k">' + (c[0] + '            ').slice(0, 11) + '</span> ' + c[1]; }).join('\n') +
         '\n<span class="d">dica: tem comandos escondidos. ↑↓ navega no histórico, Tab completa.</span>';
     },
@@ -113,6 +113,11 @@
       setTimeout(function () { if (window.Plantao) window.Plantao.start(); }, reduce ? 50 : 900);
       return '<span class="y">⚠</span> pager tocando… <span class="d">abrindo o plantão.</span>';
     },
+    caos: function () {
+      go('aovivo');
+      setTimeout(function () { if (window.AoVivo) window.AoVivo.derrubar(); }, reduce ? 50 : 1100);
+      return '<span class="rd">derrubando um servidor…</span> <span class="d">é só simulação.</span>';
+    },
     neofetch: function () {
       var logo = ['███████  ██████ ', '██      ██    ██', '█████   ██    ██', '██      ██ ▄▄ ██', '███████  ██████ ', '             ▀▀ '];
       var info = ['<span class="k">erickson</span>@<span class="k">ops</span>', '<span class="d">────────────</span>',
@@ -138,7 +143,7 @@
   };
   var ALIAS = { ajuda: 'help', '?': 'help', sobre: 'whoami', 'cat sobre.txt': 'whoami', 'ls projetos': 'projetos', 'cd projetos': 'projetos', skills: 'stack',
     cv: 'curriculo', 'currículo': 'curriculo', jogar: 'plantao', game: 'plantao', 'plantão': 'plantao', coffee: 'cafe', 'café': 'cafe', cls: 'clear', quit: 'exit',
-    about: 'whoami', projects: 'projetos', career: 'carreira', experience: 'carreira', contact: 'contato', resume: 'curriculo', oncall: 'plantao', mascot: 'mascote', play: 'plantao',
+    chaos: 'caos', about: 'whoami', projects: 'projetos', career: 'carreira', experience: 'carreira', contact: 'contato', resume: 'curriculo', oncall: 'plantao', mascot: 'mascote', play: 'plantao',
     ayuda: 'help', proyectos: 'projetos', carrera: 'carreira', experiencia: 'carreira', contacto: 'contato', guardia: 'plantao', mascota: 'mascote', jugar: 'plantao' };
   var NAMES = Object.keys(CMDS).concat(['clear', 'sudo', 'kubectl get pods', 'echo']);
 

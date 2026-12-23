@@ -15,6 +15,7 @@ Uma single-page em HTML, CSS e JavaScript puros, sem build e sem framework, chei
 - **Mini-Erickson**: um mascote em pixel art com sotaque potiguar, desenhado 100% por código. Anda pelo rodapé conforme a rolagem, fala em balões que saem da cabeça dele (com efeito de digitação), comenta os cards em que o mouse passa, segue o cursor com os olhos, pula no clique, dança forró no duplo clique, pode ser arrastado e cochila se a página fica parada.
 - **Navegação lateral** por seções (telas largas) e seções numeradas com o mesmo padrão visual.
 - **Carreira em modo RPG**: cada emprego é um nível, com barra de XP que enche na rolagem e LEVEL UP no cargo atual.
+- **Atlas ao vivo**: simulação com dados inventados. O visitante derruba um servidor, os alertas voam para o Atlas, viram um incidente só, e a A.I.D.A. mostra a causa e a correção (também pelo comando `caos` no terminal).
 - **Diagrama interativo do Atlas**: alertas correndo do Zabbix até o NOC; clicando em cada componente aparece como ele funciona por dentro, incluindo a pipeline RAG da A.I.D.A. (sinônimos → busca vetorial → re-ranking → LLM local).
 - **Minigame "Plantão no NOC"**: 30 segundos para tratar alertas antes que estourem o SLA, com MTTR, ranking e recorde.
 - **Certificações como conquistas** que desbloqueiam ao aparecer na tela.
