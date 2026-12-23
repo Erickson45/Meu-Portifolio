@@ -127,6 +127,7 @@
   /* ---------- falas: o balão sai da cabeça e o texto vai sendo digitado ---------- */
   function say(text, ms) {
     if (off || !text || el.hidden) return;
+    text = (window.T || String)(text);
     wake(true);
     clearTimeout(bubTimer); clearInterval(typeT); typeT = 0;
     var chars = Array.from(text); fullText = text;
@@ -313,6 +314,11 @@
     if (!off) x = targetX();
     requestAnimationFrame(tick);
     setTimeout(function () { if (!off && scrollY < innerHeight * .5) say(LINES.inicio, 6500); }, 900);
+  });
+
+  document.addEventListener('idioma', function (e) {
+    if (!performance.now || off || el.hidden) return;
+    say({ pt: 'Voltei pro português, visse? Agora sim, em casa! 🌵', en: 'English mode on! Same guy, same cactus. 🌵', es: '¡Modo español activado! ¿Qué tal? 🌵' }[e.detail]); jump();
   });
 
   window.Mascote = { say: say, jump: jump, party: party, dance: dance, toggle: toggle, on: function () { return !off; } };

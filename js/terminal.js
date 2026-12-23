@@ -127,7 +127,7 @@
       return window.Mascote.toggle() ? 'mini-Erickson: <span class="g">on</span>' : 'mini-Erickson: <span class="d">off</span> (digite mascote de novo pra trazer ele de volta)';
     },
     ls: function () { return '<span class="k">projetos/</span>  <span class="k">segredos/</span>  sobre.txt  ' + CV; },
-    date: function () { return new Date().toLocaleString('pt-BR'); },
+    date: function () { return new Date().toLocaleString(document.documentElement.lang); },
     uptime: function () { return 'up 5+ anos · load average: 5214 alertas, 38 incidentes, 0 pânico'; },
     ping: function () { return 'PING erickson.queiroz65@gmail.com: resposta em <span class="g">&lt; 24h</span> ✔'; },
     history: function () { return hist.length ? hist.map(function (h, i) { return '  ' + (i + 1) + '  ' + esc(h); }).join('\n') : '(vazio)'; },
@@ -137,7 +137,9 @@
     konami: function () { if (window.Mascote) window.Mascote.party(); return '🎮 cheat ativado!'; }
   };
   var ALIAS = { ajuda: 'help', '?': 'help', sobre: 'whoami', 'cat sobre.txt': 'whoami', 'ls projetos': 'projetos', 'cd projetos': 'projetos', skills: 'stack',
-    experiencia: 'carreira', cv: 'curriculo', 'currículo': 'curriculo', jogar: 'plantao', game: 'plantao', 'plantão': 'plantao', coffee: 'cafe', 'café': 'cafe', cls: 'clear', quit: 'exit' };
+    cv: 'curriculo', 'currículo': 'curriculo', jogar: 'plantao', game: 'plantao', 'plantão': 'plantao', coffee: 'cafe', 'café': 'cafe', cls: 'clear', quit: 'exit',
+    about: 'whoami', projects: 'projetos', career: 'carreira', experience: 'carreira', contact: 'contato', resume: 'curriculo', oncall: 'plantao', mascot: 'mascote', play: 'plantao',
+    ayuda: 'help', proyectos: 'projetos', carrera: 'carreira', experiencia: 'carreira', contacto: 'contato', guardia: 'plantao', mascota: 'mascote', jugar: 'plantao' };
   var NAMES = Object.keys(CMDS).concat(['clear', 'sudo', 'kubectl get pods', 'echo']);
 
   var hist = [], hi = 0;
@@ -156,9 +158,9 @@
     else if (/^echo /.test(low)) res = esc(cmd.slice(5));
     else if (/^kubectl get pods/.test(low)) res = '<span class="d">NAME                READY   STATUS    RESTARTS</span>\natlas-api-7f9c      <span class="g">1/1     Running</span>   0\natlas-worker-2b     <span class="g">1/1     Running</span>   0\naida-rag-5d1e       <span class="g">1/1     Running</span>   0\nmini-erickson-8bit  <span class="g">1/1     Running</span>   ∞';
     else if (/^kubectl/.test(low)) res = 'tenta: <span class="k">kubectl get pods</span>';
-    else if (/^(cd|cat|ls) .*segredo/.test(low)) res = '<span class="rd">permissão negada.</span> mas o código Konami funciona… ↑↑↓↓←→←→BA';
+    else if (/^(cd|cat|ls) .*(segredo|secret)/.test(low)) res = '<span class="rd">permissão negada.</span> mas o código Konami funciona… ↑↑↓↓←→←→BA';
     else if (/^(vim|nano|emacs)/.test(low)) res = 'abrindo editor… brincadeira, ninguém sai do vim. 😅';
-    else if (/^(oi|ola|olá|eai|e ai|e aí|salve|fala)\b/.test(low)) { res = 'Ôxe, salve! 👋 Digite <span class="k">help</span> pra ver o que dá pra fazer.'; m('Eita, e aí! Tudo nos conformes? 👋'); }
+    else if (/^(oi|ola|olá|eai|e ai|e aí|salve|fala|hi|hello|hey|hola)\b/.test(low)) { res = 'Ôxe, salve! 👋 Digite <span class="k">help</span> pra ver o que dá pra fazer.'; m('Eita, e aí! Tudo nos conformes? 👋'); }
     else res = 'comando não encontrado: <span class="rd">' + esc(cmd.split(' ')[0]) + '</span>. Digite <span class="k">help</span>.';
     if (res) print(res);
   }

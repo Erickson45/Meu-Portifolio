@@ -10,6 +10,7 @@ Site pessoal para apresentar minha trajetória, projetos e foco profissional em 
 
 Uma single-page em HTML, CSS e JavaScript puros, sem build e sem framework, cheia de coisa interativa:
 
+- **Três idiomas** (PT, EN e ES) trocados na hora, sem recarregar, inclusive no terminal, nos jogos e nas falas do mascote. O texto original fica em português no HTML; as traduções ficam em `js/idioma-en.js` e `js/idioma-es.js`.
 - **Terminal de verdade** no topo: `help`, `whoami`, `projetos`, `neofetch`, `curriculo`, `plantao`… e alguns comandos escondidos.
 - **Mini-Erickson**: um mascote em pixel art com sotaque potiguar, desenhado 100% por código. Anda pelo rodapé conforme a rolagem, fala em balões que saem da cabeça dele (com efeito de digitação), comenta os cards em que o mouse passa, segue o cursor com os olhos, pula no clique, dança forró no duplo clique, pode ser arrastado e cochila se a página fica parada.
 - **Navegação lateral** por seções (telas largas) e seções numeradas com o mesmo padrão visual.

@@ -108,7 +108,7 @@
     p = pts[30]; cx.fillStyle = 'rgba(196,181,253,' + al + ')'; cx.beginPath(); cx.arc(p[0], p[1], 3, 0, 6.2832); cx.fill(); label('São Paulo', p[0] - 10, p[1] + 16, 'rgba(196,181,253,' + al + ')', 'right', 11);
     beacon(pts[0][0], pts[0][1], t, al, 'São Miguel/RN');
   }
-  function label(s, x, y, c, al, n) { cx.font = '600 ' + (n || 12) + 'px "JetBrains Mono",monospace'; cx.textAlign = al || 'left'; cx.lineWidth = 4; cx.strokeStyle = 'rgba(7,11,20,.8)'; cx.strokeText(s, x, y); cx.fillStyle = c; cx.fillText(s, x, y); }
+  function label(s, x, y, c, al, n) { if (window.T) s = window.T(s); cx.font = '600 ' + (n || 12) + 'px "JetBrains Mono",monospace'; cx.textAlign = al || 'left'; cx.lineWidth = 4; cx.strokeStyle = 'rgba(7,11,20,.8)'; cx.strokeText(s, x, y); cx.fillStyle = c; cx.fillText(s, x, y); }
   function beacon(x, y, t, al, s) {
     for (var i = 0; i < 2; i++) { var k = ((t / 1900) + i * .5) % 1; cx.strokeStyle = 'rgba(52,211,153,' + (1 - k) * al + ')'; cx.lineWidth = 2; cx.beginPath(); cx.arc(x, y, 4 + k * 24, 0, 6.2832); cx.stroke(); }
     cx.fillStyle = 'rgba(52,211,153,' + al + ')'; cx.beginPath(); cx.arc(x, y, 4.5, 0, 6.2832); cx.fill();
@@ -125,7 +125,7 @@
     cx.fillStyle = 'rgba(34,211,238,' + .06 * al + ')'; cx.fill(); cx.strokeStyle = 'rgba(103,232,249,' + .85 * al + ')'; cx.lineWidth = 1.6; cx.shadowColor = '#22D3EE'; cx.shadowBlur = 12; cx.stroke(); cx.shadowBlur = 0;
     if (stage !== 1 || tw < .8) { q = vec(SM[0], SM[1]); p = proj(q[0], q[1], q[2]); beacon(p[0], p[1], t, al, 'São Miguel'); return; }
     T = reduce ? 13000 : (t - stageT) % 15000; var ph = T < 3200 ? 0 : T < 7000 ? 1 : T < 10000 ? 2 : 3;
-    hub = [CX, W > 760 ? 44 : 34];
+    hub = [CX, W > 1000 ? 44 : W > 760 ? 92 : 34];
     var scan = clamp((T - 3200) / 3400);
     for (i = 0; i < TOW.length; i++) {
       q = TOW[i]; p = proj(q.v[0], q.v[1], q.v[2]); x = p[0]; y = p[1];
@@ -135,7 +135,7 @@
       if (!done && Math.sin(t / 260 + q.r * 40) > .1) label('?', x + 7, y - 9, 'rgba(203,213,225,.75)', 'left', 11);
       if (ph === 3 && q.bad) { k = clamp((T - 10000 - q.r * 900) / 1700); if (k > 0) mail(x + (hub[0] - x) * ease(k), y - 14 + (hub[1] - y + 14) * ease(k) - Math.sin(k * Math.PI) * 26, k < 1 ? 1 : 0); }
     }
-    var txt = ph < 2 ? 'script.py → banco de dados' : ph === 2 ? 'mapa ao vivo da rede' : 'e-mail enviado pro time';
+    var txt = ph < 2 ? 'script.py → banco de dados' : ph === 2 ? 'mapa ao vivo da rede' : 'e-mail enviado pro time'; if (window.T) txt = window.T(txt);
     if (ph) { cx.font = '600 12px "JetBrains Mono",monospace'; var w = cx.measureText(txt).width + 30; cx.fillStyle = 'rgba(11,17,32,.94)'; cx.strokeStyle = ph === 3 ? 'rgba(248,113,113,.8)' : 'rgba(34,211,238,.7)'; cx.lineWidth = 1.2; cx.beginPath(); cx.rect(hub[0] - w / 2, hub[1] - 15, w, 30); cx.fill(); cx.stroke(); cx.fillStyle = '#E8EEF5'; cx.textAlign = 'center'; cx.fillText(txt, hub[0], hub[1] + 4); }
     setNote(MSG[ph]);
     q = vec(SM[0], SM[1]); p = proj(q[0], q[1], q[2]); beacon(p[0], p[1], t, al, 'São Miguel');
