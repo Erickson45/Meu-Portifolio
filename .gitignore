@@ -3,6 +3,8 @@
 
 # Currículo em PDF (tem telefone; só publicar com autorização)
 *.pdf
+!Erickson-Queiroz-Curriculo.pdf
+!Erickson-Queiroz-Resume.pdf
 
 # Sistema
 Thumbs.db

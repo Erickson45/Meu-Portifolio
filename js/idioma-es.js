@@ -547,5 +547,12 @@
   "derrubar um servidor no Atlas ao vivo": "tumbar un servidor en Atlas en vivo",
   "derrubando um servidor…": "tumbando un servidor…",
   "é só simulação.": "es solo una simulación.",
-  "Nenhum alerta agora. Aproveita o silêncio.": "Ninguna alerta ahora. Disfruta el silencio."
+  "Nenhum alerta agora. Aproveita o silêncio.": "Ninguna alerta ahora. Disfruta el silencio.",
+  "Um jogo online em pixel art em que cada monstro é uma pergunta de IA.": "Un juego online en pixel art donde cada monstruo es una pregunta de IA.",
+  "Limpa, atualiza e conserta o Windows sem propaganda, só com ferramentas oficiais.": "Limpia, actualiza y repara Windows sin publicidad, solo con herramientas oficiales.",
+  "De 2 a 3 horas de trabalho manual por dia viraram um relatório que chega sozinho.": "De 2 a 3 horas de trabajo manual por día se volvieron un informe que llega solo.",
+  "Videochamada com tradução ao vivo, feita por IA que roda no seu computador.": "Videollamadas con traducción en vivo, hecha por IA que corre en tu computadora.",
+  "Ver detalhes": "Ver detalles",
+  "Fechar detalhes": "Ocultar detalles",
+  "Currículo (PDF)": "Currículum en inglés (PDF)"
 };

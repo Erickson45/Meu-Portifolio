@@ -547,5 +547,12 @@
   "derrubar um servidor no Atlas ao vivo": "take down a server in Atlas live",
   "derrubando um servidor…": "taking down a server…",
   "é só simulação.": "it's just a simulation.",
-  "Nenhum alerta agora. Aproveita o silêncio.": "No alerts right now. Enjoy the silence."
+  "Nenhum alerta agora. Aproveita o silêncio.": "No alerts right now. Enjoy the silence.",
+  "Um jogo online em pixel art em que cada monstro é uma pergunta de IA.": "An online pixel art game where every monster is an AI question.",
+  "Limpa, atualiza e conserta o Windows sem propaganda, só com ferramentas oficiais.": "Cleans, updates and fixes Windows with no ads, using only official tools.",
+  "De 2 a 3 horas de trabalho manual por dia viraram um relatório que chega sozinho.": "2 to 3 hours of manual work a day became a report that arrives by itself.",
+  "Videochamada com tradução ao vivo, feita por IA que roda no seu computador.": "Video calls with live translation, done by AI running on your own computer.",
+  "Ver detalhes": "See details",
+  "Fechar detalhes": "Hide details",
+  "Currículo (PDF)": "Résumé (PDF)"
 };

@@ -7,7 +7,10 @@
 <meta name="description" content="Automação de infraestrutura e monitoramento com Python, Zabbix, Kubernetes e IA local. DevOps e SRE em ambientes críticos.">
 <meta property="og:title" content="Erickson Queiroz · Automação, Infra e IA">
 <meta property="og:description" content="Automação, observabilidade e IA local em ambientes críticos. Criador do Atlas, do SRE-Copilot e do RPG IA.">
-<meta property="og:image" content="https://erickson45.github.io/Meu-Portifolio/perfil.jpg">
+<meta property="og:image" content="https://erickson45.github.io/Meu-Portifolio/img/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://erickson45.github.io/Meu-Portifolio/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#070B14">
@@ -164,14 +167,16 @@ figure{margin:0}
 .shot{aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--l1);background:#0b1220}
 .shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .6s}
 .card:hover .shot img{transform:scale(1.04)}
-.p1{grid-column:span 4}.p2{grid-column:span 2}.p3,.p4{grid-column:span 3}
+.p1{grid-column:span 4}.p2{grid-column:span 2}
 .p1 .shot{aspect-ratio:21/9}
-.p5{grid-column:span 6;display:grid!important;grid-template-columns:1.05fr 1fr}
-.p5 .shot{aspect-ratio:auto;height:100%;min-height:280px;border-bottom:0;border-right:1px solid var(--l1);background:#070418;display:flex;align-items:center}
-.p5 .shot img{height:auto;object-fit:contain}
-.p5.rev{grid-template-columns:1fr 1.05fr}
-.p5.rev .shot{order:2;border-right:0;border-left:1px solid var(--l1);background:#0D1117;padding:1.2rem}
-.p5.rev .shot img{border-radius:10px;box-shadow:0 20px 40px -20px rgba(0,0,0,.9)}
+.pj{grid-column:span 3;align-self:start}
+.pj .shot{aspect-ratio:2/1;background:#070418}
+.pj .shot.txt{display:grid;place-items:center;background:radial-gradient(circle at 30% 20%,rgba(34,211,238,.22),transparent 55%),radial-gradient(circle at 80% 90%,rgba(139,92,246,.3),transparent 55%),#0A1020}
+.pj .shot .big{margin:0;font-size:clamp(2.4rem,5vw,3.6rem)}
+.pg .pj .bd{padding:1.5rem 1.6rem}.pj h3{margin-bottom:.5rem}.pj .pjs{margin:0;color:var(--tx)}
+.pjd{margin-top:.9rem}.pjd summary{cursor:pointer;width:max-content;color:var(--mu);font-weight:600;font-size:.92rem;padding:.35rem 0;list-style-position:outside;margin-left:1.1rem}
+.pjd summary:hover{color:var(--tx)}.pjd .fe,.pjd[open] .ab{display:none}.pjd[open] .fe{display:inline}
+.pjd[open] summary{margin-bottom:.6rem}.pjd .tags{padding-top:.2rem}.pj .lk{margin-top:.8rem}
 .pcm{display:inline-block!important;width:22px;height:22px;margin-right:.45rem;vertical-align:-6px;border-radius:6px}
 .nums{display:flex;flex-wrap:wrap;gap:1.4rem;margin:.2rem 0 1.1rem}
 .nums div{font-size:.8rem;color:var(--di);line-height:1.3}.nums b{display:block;font-family:var(--h);font-size:1.45rem;color:var(--tx)}
@@ -350,8 +355,9 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
 @keyframes zz{from{opacity:0;transform:translate(0,0) scale(.6)}20%{opacity:1}to{opacity:0;transform:translate(18px,-46px) scale(1.2)}}
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
 .js .rv.vis-on{opacity:1;transform:none}
-@media (max-width:1000px){.hi,.about,.who{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.p1,.p2,.p3,.p4{grid-column:span 6}.p5,.p5.rev{grid-template-columns:1fr}.p5 .shot{aspect-ratio:1200/630;height:auto;min-height:0;border-right:0;border-bottom:1px solid var(--l1)}.p5.rev .shot{order:0;aspect-ratio:auto;border-left:0}.tk{grid-template-columns:1fr 1fr}.tk .t1{grid-column:span 2;grid-row:auto}.ce{grid-template-columns:repeat(2,1fr)}.sk{grid-template-columns:1fr 1fr}.ca{left:-6px}.cb{right:-4px}.about figure{max-width:380px}.flow{gap:2rem 1.6rem}}
+@media (max-width:1000px){.hi,.about,.who{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.p1,.p2{grid-column:span 6}.tk{grid-template-columns:1fr 1fr}.tk .t1{grid-column:span 2;grid-row:auto}.ce{grid-template-columns:repeat(2,1fr)}.sk{grid-template-columns:1fr 1fr}.ca{left:-6px}.cb{right:-4px}.about figure{max-width:380px}.flow{gap:2rem 1.6rem}}
 @media (max-width:980px){.lang{margin-left:auto;margin-right:.3rem}.lang button{min-width:36px;min-height:36px}.tog{display:block}.nav{position:fixed;inset:72px 0 auto;flex-direction:column;align-items:stretch;gap:0;padding:.6rem 16px 1.2rem;background:rgba(7,11,20,.97);border-bottom:1px solid var(--l1);opacity:0;pointer-events:none;transform:translateY(-12px);transition:opacity .25s,transform .25s}.nav.open{opacity:1;pointer-events:auto;transform:none}.nav a:not(.btn){padding:.9rem 0;border-bottom:1px solid var(--l1);color:var(--tx)}.nav .btn{margin-top:1rem}.top.mo{background:rgba(7,11,20,.97)}.tog[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}.tog[aria-expanded="true"] span:nth-child(2){opacity:0}.tog[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}}
+@media (max-width:760px){.pj{grid-column:span 6}}
 @media (max-width:760px){.hero{min-height:auto;padding-top:110px}.cta .btn{width:100%}.chip{display:none}.tout{font-size:.74rem;height:250px;padding:1rem 1rem .3rem}.tin{padding:.2rem 1rem 1rem;font-size:.74rem}.tin input{font-size:16px}.st{padding:1.4rem 1.1rem}.tk,.ce,.sk{grid-template-columns:1fr}.tk .t1{grid-column:auto}.tl{padding-left:2rem}.tl li::before{left:calc(-2rem + 3px)}.xp{top:80px;gap:.7rem;padding:.6rem .75rem}.xpn{width:44px;height:44px;font-size:1.1rem}.xpp{display:none}.fx{padding:1.3rem}.flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 1.1rem}.nd[data-node=zbx]{grid-area:1/1}.nd[data-node=live]{grid-area:1/2}.nd[data-node=api]{grid-area:2/1}.nd[data-node=pg]{grid-area:2/2}.nd[data-node=cel]{grid-area:3/1}.nd[data-node=teams]{grid-area:3/2}.nd[data-node=aida]{grid-area:4/1}.nd[data-node=plan]{grid-area:4/2}.nd[data-node=noc]{grid-area:5/1}.rag{grid-template-columns:1fr 1fr}.fxd{padding:1.1rem}.ghud{gap:.4rem 1rem;padding:.75rem 1rem;font-size:.74rem}.ghud .btn{margin-left:0}#gcv{height:420px}.bubi{max-width:220px;font-size:.8rem}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
@@ -381,6 +387,7 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
       <p class="lead rv" style="--d:.14s">Analista de Aplicação e Infraestrutura focado em <strong>automação de rotinas</strong>: tiro o trabalho manual de quem está no plantão com Python, Zabbix, Kubernetes e IA local.</p>
       <div class="cta rv" style="--d:.2s">
         <a class="btn" href="#projetos">Ver projetos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn gh" data-cv href="Erickson-Queiroz-Curriculo.pdf" download>Currículo (PDF)</a>
         <a class="btn gh" href="https://www.linkedin.com/in/erickson-queiroz/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn gh" href="https://github.com/Erickson45" target="_blank" rel="noopener">GitHub</a>
       </div>
@@ -530,35 +537,49 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
         <p class="fxl"><i style="background:#F87171"></i>alerta bruto <i style="background:#C4B5FD"></i>dados <i style="background:#22D3EE"></i>incidente correlacionado <i style="background:#34D399"></i>diagnóstico pronto</p>
         <div class="fxd" id="fxd" aria-live="polite"></div>
       </article>
-      <article class="card p3 rv" data-m="Esses relatórios pouparam de 2 a 3 horas por dia. Arretado!">
-        <div class="shot"><img src="img/dash.jpg" alt="Dashboard de indicadores da rede" width="1000" height="1618" loading="lazy"></div>
-        <div class="bd"><p class="lab">Automação · Brisanet</p><h3>Relatórios automáticos de rede</h3>
-        <p>Automações em Python e Apps Script no Google Cloud que liam indicadores de mais de 4 mil sites 4G/5G, geravam gráficos e enviavam relatórios diários, eliminando de 2 a 3 horas de trabalho manual por dia (mais de 40 h/mês).</p>
-        <div class="tags"><span>Python</span><span>Apps Script</span><span>Google Cloud</span></div></div>
-      </article>
-      <article class="card p4 rv" style="--d:.08s" data-m="O Nativy traduz chamada em tempo real. Inglês não é mais desculpa, visse?">
-        <div class="bd"><p class="lab">Projeto pessoal · open source</p><h3>Nativy — tradução simultânea com IA</h3><p class="big gt">100% local</p>
-        <p>Chamadas de vídeo via WebRTC com tradução simultânea por IA local (Whisper + Ollama), pensado para profissionais de TI em entrevistas e reuniões em inglês.</p>
-        <div class="tags"><span>FastAPI</span><span>WebRTC</span><span>Whisper</span><span>Ollama</span></div>
-        <a class="lk" href="https://github.com/Erickson45/nativy" target="_blank" rel="noopener">Ver código →</a></div>
-      </article>
-      <article class="card p5 rv" data-m="Esse RPG fui eu que fiz! Cada monstro é uma pergunta de IA. 🐉">
+      <article class="card pj rv" data-m="Esse RPG fui eu que fiz! Cada monstro é uma pergunta de IA. 🐉">
         <div class="shot"><img src="img/rpg-ia.png" alt="Capa do RPG IA: Academia Arcana de Elyndor, com guerreiro, mago e arqueira em pixel art" width="1200" height="630" loading="lazy"></div>
         <div class="bd"><p class="lab">Projeto pessoal · open source</p><h3>RPG IA — Academia Arcana de Elyndor</h3>
-        <p>RPG em pixel art, no navegador, para aprender Inteligência Artificial: cada monstro é uma pergunta. Toda a arte é desenhada por código em canvas, e o servidor decide XP, moedas e acertos. Tem multijogador em tempo real com chat, duelos e chefões em grupo.</p>
-        <div class="nums"><div><b>1.014</b>perguntas</div><div><b>18</b>classes</div><div><b>42</b>monstros</div><div><b>6</b>dungeons</div></div>
-        <p>Ficou no ar numa VM Linux que eu mesmo administrava: Gunicorn + Nginx, HTTPS com Let's Encrypt, serviços systemd, backup diário do banco, fail2ban e ufw, deploy por script e testes automatizados de carga e de jogabilidade.</p>
-        <div class="tags"><span>Python / Flask</span><span>SQLite (WAL)</span><span>WebSockets</span><span>Canvas / JS</span><span>Nginx</span><span>Gunicorn</span><span>Linux / VPS</span></div>
+        <p class="pjs">Um jogo online em pixel art em que cada monstro é uma pergunta de IA.</p>
+        <details class="pjd"><summary><span class="ab">Ver detalhes</span><span class="fe">Fechar detalhes</span></summary>
+          <p>RPG em pixel art, no navegador, para aprender Inteligência Artificial: cada monstro é uma pergunta. Toda a arte é desenhada por código em canvas, e o servidor decide XP, moedas e acertos. Tem multijogador em tempo real com chat, duelos e chefões em grupo.</p>
+          <div class="nums"><div><b>1.014</b>perguntas</div><div><b>18</b>classes</div><div><b>42</b>monstros</div><div><b>6</b>dungeons</div></div>
+          <p>Ficou no ar numa VM Linux que eu mesmo administrava: Gunicorn + Nginx, HTTPS com Let's Encrypt, serviços systemd, backup diário do banco, fail2ban e ufw, deploy por script e testes automatizados de carga e de jogabilidade.</p>
+          <div class="tags"><span>Python / Flask</span><span>SQLite (WAL)</span><span>WebSockets</span><span>Canvas / JS</span><span>Nginx</span><span>Gunicorn</span><span>Linux / VPS</span></div>
+        </details>
         <a class="lk" href="https://github.com/Erickson45/RPG-IA" target="_blank" rel="noopener">Ver código →</a></div>
       </article>
-      <article class="card p5 rev rv" data-m="O PC Estribado limpa e conserta o Windows sem propaganda nenhuma. Coisa fina, visse? 🧹">
+      <article class="card pj rv" data-m="O PC Estribado limpa e conserta o Windows sem propaganda nenhuma. Coisa fina, visse? 🧹">
         <div class="shot"><img src="img/pc-estribado.jpg" alt="Tela inicial do PC Estribado com nota de saúde do PC, uso de CPU e RAM ao vivo e o hardware da máquina" width="1224" height="781" loading="lazy"></div>
         <div class="bd"><p class="lab"><img class="pcm" src="img/pc-estribado-mascote.png" alt="" width="28" height="28" loading="lazy">Projeto pessoal · open source · MIT</p><h3>PC Estribado — manutenção do Windows numa janela só</h3>
-        <p>Limpeza, saúde do sistema, drivers e atualizações num app desktop em português, sem propaganda. Por baixo usa só ferramentas oficiais do Windows (SFC, DISM, Windows Update, Defender, winget) e mostra tudo o que está fazendo, ao vivo.</p>
-        <div class="nums"><div><b>0–100</b>nota de saúde</div><div><b>SHA-256</b>atualização verificada</div><div><b>0</b>telemetria</div></div>
-        <p>Pensado com mentalidade de SRE: nada é apagado sem o usuário ver antes, tudo que dá é reversível, tarefas podem ser canceladas no meio e há manutenção automática semanal pelo Agendador de Tarefas.</p>
-        <div class="tags"><span>Python 3.12</span><span>pywebview</span><span>PowerShell / CIM</span><span>psutil</span><span>PyInstaller</span><span>Inno Setup</span><span>GitHub Releases</span></div>
+        <p class="pjs">Limpa, atualiza e conserta o Windows sem propaganda, só com ferramentas oficiais.</p>
+        <details class="pjd"><summary><span class="ab">Ver detalhes</span><span class="fe">Fechar detalhes</span></summary>
+          <p>Limpeza, saúde do sistema, drivers e atualizações num app desktop em português, sem propaganda. Por baixo usa só ferramentas oficiais do Windows (SFC, DISM, Windows Update, Defender, winget) e mostra tudo o que está fazendo, ao vivo.</p>
+          <div class="nums"><div><b>0–100</b>nota de saúde</div><div><b>SHA-256</b>atualização verificada</div><div><b>0</b>telemetria</div></div>
+          <p>Pensado com mentalidade de SRE: nada é apagado sem o usuário ver antes, tudo que dá é reversível, tarefas podem ser canceladas no meio e há manutenção automática semanal pelo Agendador de Tarefas.</p>
+          <div class="tags"><span>Python 3.12</span><span>pywebview</span><span>PowerShell / CIM</span><span>psutil</span><span>PyInstaller</span><span>Inno Setup</span><span>GitHub Releases</span></div>
+        </details>
         <a class="lk" href="https://github.com/Erickson45/pc-estribado" target="_blank" rel="noopener">Ver código e baixar →</a></div>
+      </article>
+      <article class="card pj rv" data-m="Esses relatórios pouparam de 2 a 3 horas por dia. Arretado!">
+        <div class="shot"><img src="img/dash.jpg" alt="Dashboard de indicadores da rede" width="1000" height="1618" loading="lazy"></div>
+        <div class="bd"><p class="lab">Automação · Brisanet</p><h3>Relatórios automáticos de rede</h3>
+        <p class="pjs">De 2 a 3 horas de trabalho manual por dia viraram um relatório que chega sozinho.</p>
+        <details class="pjd"><summary><span class="ab">Ver detalhes</span><span class="fe">Fechar detalhes</span></summary>
+          <p>Automações em Python e Apps Script no Google Cloud que liam indicadores de mais de 4 mil sites 4G/5G, geravam gráficos e enviavam relatórios diários, eliminando de 2 a 3 horas de trabalho manual por dia (mais de 40 h/mês).</p>
+          <div class="tags"><span>Python</span><span>Apps Script</span><span>Google Cloud</span></div>
+        </details>
+        </div>
+      </article>
+      <article class="card pj rv" data-m="O Nativy traduz chamada em tempo real. Inglês não é mais desculpa, visse?">
+        <div class="shot txt"><p class="big gt">100% local</p></div>
+        <div class="bd"><p class="lab">Projeto pessoal · open source</p><h3>Nativy — tradução simultânea com IA</h3>
+        <p class="pjs">Videochamada com tradução ao vivo, feita por IA que roda no seu computador.</p>
+        <details class="pjd"><summary><span class="ab">Ver detalhes</span><span class="fe">Fechar detalhes</span></summary>
+          <p>Chamadas de vídeo via WebRTC com tradução simultânea por IA local (Whisper + Ollama), pensado para profissionais de TI em entrevistas e reuniões em inglês.</p>
+          <div class="tags"><span>FastAPI</span><span>WebRTC</span><span>Whisper</span><span>Ollama</span></div>
+        </details>
+        <a class="lk" href="https://github.com/Erickson45/nativy" target="_blank" rel="noopener">Ver código →</a></div>
       </article>
     </div>
   </div>
@@ -653,6 +674,7 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
       <p class="lead" style="margin-inline:auto">Bora trocar ideia sobre automação, observabilidade, SRE e IA. Também curto falar de palestras, comunidade e projetos open source.</p>
       <div class="cta">
         <a class="btn" href="mailto:erickson.queiroz65@gmail.com" data-m="Manda um e-mail, que eu respondo ligeirinho!">Enviar e-mail</a>
+        <a class="btn gh" data-cv href="Erickson-Queiroz-Curriculo.pdf" download>Currículo (PDF)</a>
         <a class="btn gh" href="https://www.linkedin.com/in/erickson-queiroz/" target="_blank" rel="noopener">LinkedIn</a>
         <a class="btn gh" href="https://github.com/Erickson45" target="_blank" rel="noopener">GitHub</a>
       </div>
@@ -679,6 +701,7 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
   if(dots&&'IntersectionObserver'in window){dots.innerHTML=SECS.map(function(s){return '<a href="#'+s[0]+'" aria-label="'+s[1]+'"><span>'+s[1]+'</span></a>'}).join('');var dl=dots.querySelectorAll('a');
     var dio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var i=SECS.findIndex(function(s){return s[0]===e.target.id});dl.forEach(function(a,j){a.classList.toggle('on',j===i);if(j===i)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})})},{rootMargin:'-45% 0px -50% 0px'});
     SECS.forEach(function(s){var el=document.getElementById(s[0]);if(el)dio.observe(el)})}
+  document.addEventListener('idioma',function(e){document.querySelectorAll('[data-cv]').forEach(function(a){a.href=e.detail==='pt'?'Erickson-Queiroz-Curriculo.pdf':'Erickson-Queiroz-Resume.pdf'})});
   var tog=document.querySelector('.tog'),nav=document.getElementById('menu');
   function sm(o){nav.classList.toggle('open',o);top.classList.toggle('mo',o);tog.setAttribute('aria-expanded',o);tog.setAttribute('aria-label',(window.T||String)(o?'Fechar menu':'Abrir menu'))}
   tog.addEventListener('click',function(){sm(!nav.classList.contains('open'))});nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){sm(false)})});

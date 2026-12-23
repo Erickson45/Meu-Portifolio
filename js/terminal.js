@@ -7,6 +7,8 @@
   var CV = 'Erickson-Queiroz-Curriculo.pdf';
   var PR = '<span class="k">erickson@ops</span><span class="d">:~$</span> ';
 
+  document.addEventListener('idioma', function (e) { CV = e.detail === 'pt' ? 'Erickson-Queiroz-Curriculo.pdf' : 'Erickson-Queiroz-Resume.pdf'; });
+
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function print(html) { out.insertAdjacentHTML('beforeend', html + '\n'); out.scrollTop = out.scrollHeight; }
   function a(href, txt, ext) { return '<a href="' + href + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + '>' + txt + '</a>'; }
