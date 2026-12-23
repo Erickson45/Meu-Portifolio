@@ -14,59 +14,18 @@
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
   function rand(a) { return a[Math.floor(Math.random() * a.length)]; }
 
-  /* ---------- sprite (18 x 25, com 1 px de folga em volta para o contorno) ---------- */
-  var C = { o: 'rgba(232,238,245,.92)', h: '#1A120D', H: '#4A3426', s: '#E6B992', S: '#C99470', b: '#5A3E2E', e: '#17121F', m: '#9B3F36',
-    t: '#1E1D29', T: '#2E2C3D', g: '#A78BFA', p: '#9AA3AE', P: '#7D8693', k: '#F1F5F9', r: '#E2E8F0' };
-  var GW = 18, GH = 25, OY = 0;
+  /* ---------- sprite: o desenho fica em js/boneco.js (com 1 px de folga em volta para o contorno) ---------- */
+  var B = window.Boneco; if (!B) return;
+  var OUT = 'rgba(232,238,245,.92)', GW = B.W + 2, GH = B.H + 3;
   var spr = document.createElement('canvas'); spr.width = GW; spr.height = GH; var g = spr.getContext('2d');
   var sil = document.createElement('canvas'); sil.width = GW; sil.height = GH; var sg = sil.getContext('2d');
   var ctx = cv.getContext('2d');
-  function R(x, y, w, h, c) { g.fillStyle = C[c]; g.fillRect(x + 1, y + 2 + OY, w, h); }
-
-  function paint(p) {
-    g.clearRect(0, 0, GW, GH); OY = 0;
-    if (p.legs === 'walkA') { R(4, 18, 3, 2, 'p'); R(4, 20, 3, 1, 'k'); R(9, 18, 3, 3, 'p'); R(9, 21, 3, 1, 'k'); }
-    else if (p.legs === 'walkB') { R(4, 18, 3, 3, 'p'); R(4, 21, 3, 1, 'k'); R(9, 18, 3, 2, 'p'); R(9, 20, 3, 1, 'k'); }
-    else if (p.legs === 'jump') { R(4, 18, 3, 2, 'p'); R(9, 18, 3, 2, 'p'); R(3, 20, 3, 1, 'k'); R(10, 20, 3, 1, 'k'); }
-    else { R(4, 18, 3, 3, 'p'); R(9, 18, 3, 3, 'p'); R(4, 21, 3, 1, 'k'); R(9, 21, 3, 1, 'k'); }
-    R(7, 18, 2, 1, 'p'); R(7, 19, 2, p.legs === 'jump' ? 1 : 2, 'T'); R(6, 18, 1, 2, 'P'); R(9, 18, 1, 2, 'P');
-    OY = p.bob || 0;
-    /* camiseta preta com o fantasminha roxo */
-    R(3, 12, 10, 6, 't'); R(3, 17, 10, 1, 'T'); R(6, 12, 4, 1, 'T');
-    R(6, 13, 4, 1, 'g'); R(5, 14, 6, 2, 'g'); R(5, 16, 1, 1, 'g'); R(7, 16, 2, 1, 'g'); R(10, 16, 1, 1, 'g');
-    R(6, 14, 1, 1, 't'); R(9, 14, 1, 1, 't'); R(7, 15, 2, 1, 't');
-    /* braços */
-    var A = p.arms;
-    if (A === 'up') { R(2, 12, 1, 1, 't'); R(1, 8, 1, 4, 's'); R(13, 12, 1, 1, 't'); R(14, 8, 1, 4, 's'); }
-    else if (A === 'wave1' || A === 'wave2') {
-      R(2, 12, 1, 3, 't'); R(2, 15, 1, 2, 's'); R(13, 12, 1, 1, 't'); R(14, 10, 1, 2, 's');
-      if (A === 'wave1') R(14, 7, 2, 3, 's'); else R(13, 7, 2, 3, 's');
-    }
-    else if (A === 'swingA') { R(2, 12, 1, 3, 't'); R(2, 15, 1, 2, 's'); R(13, 12, 1, 2, 't'); R(13, 14, 1, 2, 's'); }
-    else if (A === 'swingB') { R(2, 12, 1, 2, 't'); R(2, 14, 1, 2, 's'); R(13, 12, 1, 3, 't'); R(13, 15, 1, 2, 's'); }
-    else { R(2, 12, 1, 3, 't'); R(2, 15, 1, 2, 's'); R(13, 12, 1, 3, 't'); R(13, 15, 1, 2, 's'); }
-    /* rosto */
-    R(6, 11, 4, 1, 'S');
-    R(4, 4, 8, 7, 's'); R(3, 6, 1, 2, 's'); R(12, 6, 1, 2, 's'); R(3, 8, 1, 1, 'r');
-    /* cabelo cacheado */
-    R(5, 0, 2, 1, 'h'); R(9, 0, 3, 1, 'h'); R(4, 1, 8, 1, 'h'); R(3, 2, 10, 2, 'h'); R(2, 3, 1, 2, 'h'); R(13, 3, 1, 1, 'h');
-    R(3, 4, 2, 1, 'h'); R(7, 4, 2, 1, 'h'); R(11, 4, 2, 1, 'h'); R(3, 5, 1, 1, 'h'); R(12, 5, 1, 1, 'h');
-    R(5, 1, 1, 1, 'H'); R(8, 1, 1, 1, 'H'); R(10, 2, 1, 1, 'H'); R(4, 2, 1, 1, 'H'); R(6, 3, 1, 1, 'H'); R(11, 3, 1, 1, 'H');
-    /* sobrancelhas e olhos (seguem o mouse) */
-    R(5, 5, 2, 1, 'h'); R(9, 5, 2, 1, 'h');
-    if (p.eyes === 'closed') { R(5, 7, 2, 1, 'e'); R(9, 7, 2, 1, 'e'); }
-    else if (p.eyes === 'happy') { R(5, 7, 1, 1, 'e'); R(6, 6, 1, 1, 'e'); R(9, 6, 1, 1, 'e'); R(10, 7, 1, 1, 'e'); }
-    else { var dx = p.eyes === 'L' ? -1 : p.eyes === 'R' ? 1 : 0; R(6 + dx, 6, 1, 2, 'e'); R(9 + dx, 6, 1, 2, 'e'); }
-    /* nariz, barba e boca */
-    R(8, 8, 1, 1, 'S');
-    R(4, 8, 1, 3, 'b'); R(11, 8, 1, 3, 'b'); R(5, 10, 6, 1, 'b'); R(6, 9, 4, 1, 'b');
-    if (p.mouth === 'open') R(7, 9, 2, 2, 'm'); else if (p.mouth === 'smile') R(7, 9, 2, 1, 'm');
-  }
+  function paint(p) { g.clearRect(0, 0, GW, GH); B.draw(g, 1, 2, p); }
 
   function render() {
     sg.globalCompositeOperation = 'source-over'; sg.clearRect(0, 0, GW, GH);
     sg.drawImage(spr, 1, 0); sg.drawImage(spr, -1, 0); sg.drawImage(spr, 0, 1); sg.drawImage(spr, 0, -1);
-    sg.globalCompositeOperation = 'source-in'; sg.fillStyle = C.o; sg.fillRect(0, 0, GW, GH);
+    sg.globalCompositeOperation = 'source-in'; sg.fillStyle = OUT; sg.fillRect(0, 0, GW, GH);
     sg.globalCompositeOperation = 'source-over'; sg.drawImage(spr, 0, 0);
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
     ctx.imageSmoothingEnabled = false; ctx.drawImage(sil, 0, 0, cv.width, cv.height);
@@ -75,7 +34,7 @@
   /* ---------- tamanho ---------- */
   var S, w, h, BASE = 12;
   function size() {
-    S = innerWidth < 761 ? 2 : 3; w = GW * S; h = GH * S;
+    S = innerWidth < 761 ? 1 : 2; w = GW * S; h = GH * S;
     var d = Math.min(devicePixelRatio || 1, 2);
     cv.width = w * d; cv.height = h * d; cv.style.width = w + 'px'; cv.style.height = h + 'px';
     bub.style.bottom = (BASE + h + 6) + 'px';
@@ -161,7 +120,7 @@
 
   function floatChar(ch, color) {
     var z = document.createElement('span'); z.className = 'zz'; z.textContent = ch; z.style.color = color;
-    z.style.left = (x + w * (.55 + Math.random() * .3)) + 'px'; z.style.bottom = (BASE + h - 6) + 'px'; z.style.fontSize = (S * 5) + 'px';
+    z.style.left = (x + w * (.55 + Math.random() * .3)) + 'px'; z.style.bottom = (BASE + h - 6) + 'px'; z.style.fontSize = (S * 4 + 8) + 'px';
     document.body.appendChild(z); setTimeout(function () { z.remove(); }, 2500);
   }
 
@@ -207,6 +166,7 @@
   var LINES = {
     inicio: 'Ôxe, chegou visita! 👋 Eu sou o mini-Erickson, direto de São Miguel/RN. Clica em mim, me arrasta ou testa o terminal aí em cima, visse?',
     sobre: 'Esse aí sou eu em HD. Eu sou a versão 8-bit, mais arretada. 😎',
+    terra: 'Olha minha terra aí, macho! Clica pra descer até São Miguel. 🌵',
     carreira: 'Cada emprego foi um nível, macho. Rola aí pra me ver upar!',
     projetos: 'O Atlas é meu xodó, visse? −60% no tempo de abrir chamado. Arretado demais!',
     plantao: 'Duvido tu segurar 30 segundos de plantão sem ficar aperreado 😏',

@@ -77,7 +77,7 @@
         ['Nativy', 'tradução simultânea em vídeo, IA 100% local', 'https://github.com/Erickson45/nativy'],
         ['RPG IA', 'RPG em pixel art pra aprender IA, open source', 'https://github.com/Erickson45/RPG-IA'],
         ['PC Estribado', 'manutenção do Windows numa janela só, open source', 'https://github.com/Erickson45/pc-estribado'],
-        ['Relatórios', '1.000 sites 4G/5G, −20 h/mês de trabalho manual', '']
+        ['Relatórios', '+4 mil sites 4G/5G, −40 h/mês de trabalho manual', '']
       ].map(function (p) { return '<span class="g">▸</span> ' + (p[2] ? a(p[2], p[0], 1) : '<span class="k">' + p[0] + '</span>') + ' <span class="d">— ' + p[1] + '</span>'; }).join('\n') +
         '\n<span class="d">rolando até os projetos…</span>';
     },

@@ -206,6 +206,20 @@ figure{margin:0}
 .fxl{margin:1.4rem 0 0;font-size:.82rem!important;color:var(--di)!important}
 .fxl i{display:inline-block;width:8px;height:8px;border-radius:50%;margin:0 .35rem 0 .9rem;vertical-align:1px}
 .fxl i:first-child{margin-left:0}
+/* globo */
+.glc{position:relative;padding:0;overflow:hidden;background:radial-gradient(ellipse at 65% 45%,#0D1830,#070B14 72%)}
+.glw{position:relative;height:min(680px,82vh);min-height:560px}
+#glcv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.glw[data-stage="0"] #glcv{cursor:grab}.glw[data-stage="0"] #glcv:active{cursor:grabbing}
+.glb{position:absolute;left:24px;bottom:24px;width:min(400px,calc(100% - 48px));padding:1.3rem 1.4rem 1.4rem;border-radius:18px;background:rgba(9,14,27,.9);border:1px solid var(--l2)}
+.glb h3{font-size:1.35rem;margin-bottom:.4rem}.glb p{color:var(--mu);font-size:.95rem;margin-bottom:1rem}
+.gls{position:absolute;left:24px;top:24px;display:flex;gap:.4rem;flex-wrap:wrap;z-index:1}
+.gls button{font:500 .78rem var(--m);color:#C5D0DD;background:rgba(9,14,27,.86);border:1px solid var(--l2);border-radius:99px;padding:.5rem .85rem;min-height:36px;cursor:pointer;transition:background .2s,color .2s}
+.gls button:hover{color:#fff;border-color:var(--cy)}.gls button[aria-current]{background:var(--cy);color:#06111C;border-color:var(--cy)}
+#glnote{position:absolute;right:24px;bottom:24px;margin:0;font:500 .8rem var(--m);color:var(--tx);background:rgba(9,14,27,.86);border:1px solid var(--l1);border-radius:10px;padding:.45rem .8rem}#glnote[hidden]{display:none}
+@media (min-width:761px){.glw[data-stage="2"] #glnote,.glw[data-stage="3"] #glnote{top:24px;bottom:auto}}
+.glf{font-size:.78rem;color:var(--di);margin:.8rem 0 0}
+@media (max-width:760px){.glw{height:auto;min-height:0;display:flex;flex-direction:column}#glcv{position:static;height:400px;order:1}.gls{position:static;order:0;padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:.4rem}.gls button{padding:.45rem .5rem;font-size:.74rem;min-height:42px}.glb{position:static;order:3;width:auto;border:0;border-top:1px solid var(--l1);border-radius:0;background:none;min-height:262px}.glb .btn{width:100%}#glnote{position:static;order:2;margin:10px 14px;text-align:center;font-size:.74rem}#glnote[hidden]{display:block;visibility:hidden}}
 /* minigame */
 .game{padding:0}
 .ghud{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.4rem;padding:.85rem 1.2rem;border-bottom:1px solid var(--l1);font-family:var(--m);font-size:.8rem;color:var(--mu)}
@@ -373,6 +387,21 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
   </div>
 </section>
 
+<section class="sec" id="terra">
+  <div class="c">
+    <div class="hd"><p class="ey rv">De onde eu venho</p><h2 class="rv">Do interior do RN <span class="gt">pro mundo</span></h2><p class="lead rv">Gire o globo e desça comigo até São Miguel, onde eu vivo e trabalho.</p></div>
+    <div class="card glc rv">
+      <div class="glw" id="glw" data-stage="0">
+        <canvas id="glcv" role="img" aria-label="Globo 3D de pontos de luz com São Miguel, no Rio Grande do Norte, em destaque. A viagem passa pelas torres da rede no estado e termina em cenas em pixel art da cidade e do escritório."></canvas>
+        <div class="gls" role="group" aria-label="Paradas da viagem"><button type="button" data-st="0" aria-current="step">Mundo</button><button type="button" data-st="1">Rio Grande do Norte</button><button type="button" data-st="2">São Miguel</button><button type="button" data-st="3">Escritório</button></div>
+        <div class="glb"><div aria-live="polite"><h3 id="glt">O mundo é grande</h3><p id="glp">Mas a minha história começa num pontinho verde do interior do Rio Grande do Norte. Fui tentar a vida em São Paulo e voltei. Bora ver de perto?</p></div><button class="btn sm" id="glnx" type="button">Viajar até lá →</button></div>
+        <p id="glnote">Arraste para girar</p>
+      </div>
+    </div>
+    <p class="glf">Mapa simplificado. Torres, casa e escritório são ilustrações.</p>
+  </div>
+</section>
+
 <section class="sec" id="carreira">
   <div class="c">
     <div class="hd"><p class="ey rv">Carreira</p><h2 class="rv">Do primeiro chamado <span class="gt">à automação</span></h2><p class="lead rv">Cada emprego foi um nível. Role a página para subir de nível comigo.</p></div>
@@ -389,7 +418,7 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
         <li class="rv"><div class="yr">out/2022 — mai/2023</div><h3>Suporte Técnico (Estágio)</h3><div class="co">DBcorp</div><p>Suporte a sistemas ERP e usuários internos; primeiro contato com ambientes corporativos de grande porte.</p></li>
         <li class="rv"><div class="yr">set/2023 — mai/2024</div><h3>Analista de Suporte Técnico</h3><div class="co">Tivit</div><p>Sustentação N2/N3 para grandes contas corporativas, ~80 chamados por dia dentro do SLA, e mentoria voluntária no Instituto TIVIT.</p></li>
         <li class="rv"><div class="yr">mai/2024 — set/2024</div><h3>Analista de NOC</h3><div class="co">MDsystems</div><p>Monitoramento proativo e observabilidade 24/7 de servidores, firewalls e backups com Zabbix, Grafana, Fortinet e Barracuda.</p></li>
-        <li class="rv"><div class="yr">out/2024 — set/2025</div><h3>Analista de Telecomunicações</h3><div class="co">Brisanet</div><p>Automações em Python e Google Apps Script, dashboards executivos de performance de uma rede 4G/5G com ~1.000 sites e dados para decisão técnica. Palestra de IA para 50 profissionais.</p></li>
+        <li class="rv"><div class="yr">out/2024 — set/2025</div><h3>Analista de Telecomunicações</h3><div class="co">Brisanet</div><p>Automações em Python e Google Apps Script, dashboards executivos de performance de uma rede 4G/5G com mais de 4 mil sites e dados para decisão técnica. Palestra de IA para 50 profissionais.</p></li>
         <li class="rv"><div class="yr">out/2025 — mai/2026</div><h3>Técnico de Infraestrutura</h3><div class="co">Softplan</div><p>Suporte e sustentação da infraestrutura, acompanhando de perto o NOC e o ciclo de vida de incidentes. Base que levou à promoção e deu origem ao Atlas.</p></li>
         <li class="rv now"><div class="yr">mai/2026 — atual</div><h3>Analista de Aplicação e Infraestrutura</h3><div class="co">Softplan</div><p>Responsável pelas automações do setor. Opero ambientes críticos com 5 a 7 mil alertas/dia, workloads em Kubernetes (Rancher) e filas RabbitMQ. Criei o Atlas (−60% no tempo de abertura de chamados) e a A.I.D.A., que entrega diagnósticos em ~2 min.</p></li>
       </ol>
@@ -437,7 +466,7 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
       <article class="card p3 rv" data-m="Esses relatórios pouparam de 2 a 3 horas por dia. Arretado!">
         <div class="shot"><img src="img/dash.jpg" alt="Dashboard de indicadores da rede" width="1000" height="1618" loading="lazy"></div>
         <div class="bd"><p class="lab">Automação · Brisanet</p><h3>Relatórios automáticos de rede</h3>
-        <p>Automações em Python e Apps Script no Google Cloud que liam indicadores de ~1.000 sites 4G/5G, geravam gráficos e enviavam relatórios diários, eliminando de 2 a 3 horas de trabalho manual por dia (mais de 40 h/mês).</p>
+        <p>Automações em Python e Apps Script no Google Cloud que liam indicadores de mais de 4 mil sites 4G/5G, geravam gráficos e enviavam relatórios diários, eliminando de 2 a 3 horas de trabalho manual por dia (mais de 40 h/mês).</p>
         <div class="tags"><span>Python</span><span>Apps Script</span><span>Google Cloud</span></div></div>
       </article>
       <article class="card p4 rv" style="--d:.08s" data-m="O Nativy traduz chamada em tempo real. Inglês não é mais desculpa, visse?">
@@ -579,7 +608,7 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
   function sc(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;top.classList.toggle('on',y>20);bar.style.transform='scaleX('+(h>0?y/h:0)+')'}
   addEventListener('scroll',sc,{passive:true});addEventListener('resize',sc);sc();
   /* navegação lateral por seções */
-  var dots=document.getElementById('dots'),SECS=[['inicio','Início'],['sobre','Sobre'],['carreira','Carreira'],['projetos','Projetos'],['plantao','Minigame'],['palestras','Palestras'],['certificacoes','Certificações'],['stack','Stack'],['quem','Fora do terminal'],['contato','Contato']];
+  var dots=document.getElementById('dots'),SECS=[['inicio','Início'],['sobre','Sobre'],['terra','De onde eu venho'],['carreira','Carreira'],['projetos','Projetos'],['plantao','Minigame'],['palestras','Palestras'],['certificacoes','Certificações'],['stack','Stack'],['quem','Fora do terminal'],['contato','Contato']];
   if(dots&&'IntersectionObserver'in window){dots.innerHTML=SECS.map(function(s){return '<a href="#'+s[0]+'" aria-label="'+s[1]+'"><span>'+s[1]+'</span></a>'}).join('');var dl=dots.querySelectorAll('a');
     var dio=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var i=SECS.findIndex(function(s){return s[0]===e.target.id});dl.forEach(function(a,j){a.classList.toggle('on',j===i);if(j===i)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})})},{rootMargin:'-45% 0px -50% 0px'});
     SECS.forEach(function(s){var el=document.getElementById(s[0]);if(el)dio.observe(el)})}
@@ -613,10 +642,12 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
   document.addEventListener('visibilitychange',function(){run=!document.hidden;if(run)go()});
 })();
 </script>
+<script src="js/boneco.js" defer></script>
 <script src="js/mascote.js" defer></script>
 <script src="js/terminal.js" defer></script>
 <script src="js/rpg.js" defer></script>
 <script src="js/fluxo.js" defer></script>
 <script src="js/plantao.js" defer></script>
+<script src="js/globo.js" defer></script>
 </body>
 </html>
