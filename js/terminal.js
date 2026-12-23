@@ -91,8 +91,8 @@
     },
     carreira: function () {
       setTimeout(function () { go('carreira'); }, 900);
-      return ['Nv.1 Suporte de Redes · Brisanet', 'Nv.2 Técnico de TI · Telecardio', 'Nv.3 Suporte (estágio) · DBcorp', 'Nv.4 Analista de Suporte · Tivit',
-        'Nv.5 Analista de NOC · MDsystems', 'Nv.6 Analista de Telecom · Brisanet', 'Nv.7 Técnico de Infra · Softplan', '<span class="v">Nv.8 Analista de Aplicação e Infra · Softplan ★</span>']
+      return ['Nv.1 Aux. de Suporte Técnico · Brisanet', 'Nv.2 Suporte ao Cliente · Telecárdio', 'Nv.3 Suporte (estágio) · DBcorp', 'Nv.4 Técnico de Suporte · Tivit',
+        'Nv.5 Analista de Suporte (NOC) · MDsystems', 'Nv.6 Analista de Telecom · Brisanet', 'Nv.7 Técnico de Infra · Softplan', '<span class="v">Nv.8 Analista de Aplicação e Infra · Softplan ★</span>']
         .map(function (l) { return '<span class="g">▸</span> ' + l; }).join('\n');
     },
     contato: function () {
