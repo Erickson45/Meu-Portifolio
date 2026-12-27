@@ -101,7 +101,7 @@
     var c = CASE[cur]; c.hit.forEach(function (x, i) { later(function () { state(x, ''); ring(x, '52,211,153'); }, 350 + i * 260); });
     later(function () {
       phase = 'done'; core.classList.remove('hot'); core.classList.add('ok'); Object.keys(btn).forEach(function (x) { btn[x].disabled = false; }); done();
-      m('Tá vendo? Um monte de alerta e era um problema só. É pra isso que o Atlas existe! 💜');
+      m('Tá vendo? Um monte de alerta e era um problema só. Foi pra isso que eu criei o Atlas! 💜');
     }, 700 + c.hit.length * 260);
   }
   st.addEventListener('click', function (e) { var b = e.target.closest('[data-h]'); if (b) crash(b.getAttribute('data-h')); });

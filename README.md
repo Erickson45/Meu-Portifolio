@@ -2,7 +2,7 @@
 
 [![Qualidade do site](https://github.com/Erickson45/Meu-Portifolio/actions/workflows/qualidade.yml/badge.svg)](https://github.com/Erickson45/Meu-Portifolio/actions/workflows/qualidade.yml)
 
-Site pessoal para apresentar minha trajetória, projetos e foco profissional em **DevOps, SRE, Automação e AIOps**.
+Site pessoal para apresentar minha trajetória, projetos e foco profissional em **automação de rotinas, infraestrutura, observabilidade e IA**.
 
 🔗 **Live:** https://erickson45.github.io/Meu-Portifolio/
 
@@ -16,14 +16,14 @@ Uma single-page em HTML, CSS e JavaScript puros, sem build e sem framework, chei
 - **Navegação lateral** por seções (telas largas) e seções numeradas com o mesmo padrão visual.
 - **Carreira em modo RPG**: cada emprego é um nível, com barra de XP que enche na rolagem e LEVEL UP no cargo atual.
 - **Atlas ao vivo**: simulação com dados inventados. O visitante derruba um servidor, os alertas voam para o Atlas, viram um incidente só, e a A.I.D.A. mostra a causa e a correção (também pelo comando `caos` no terminal).
-- **Diagrama interativo do Atlas**: alertas correndo do Zabbix até o NOC; clicando em cada componente aparece como ele funciona por dentro, incluindo a pipeline RAG da A.I.D.A. (sinônimos → busca vetorial → re-ranking → LLM local).
+- **Diagrama interativo do Atlas**: a arquitetura dele enquanto esteve no ar, com alertas correndo do Zabbix até o NOC; clicando em cada componente aparece como ele funcionava por dentro, incluindo a pipeline RAG da A.I.D.A. (sinônimos → busca vetorial → re-ranking → LLM local).
 - **Minigame "Plantão no NOC"**: 30 segundos para tratar alertas antes que estourem o SLA, com MTTR, ranking e recorde.
 - **Certificações como conquistas** que desbloqueiam ao aparecer na tela.
 - Easter egg: o código Konami (↑↑↓↓←→←→BA).
 
 ### Projetos em destaque
 
-- **Atlas** — plataforma interna de AIOps para centralizar alertas do Zabbix, automatizar triagem e acelerar resposta a incidentes (um módulo sanitizado está publicado [aqui](https://github.com/Erickson45/Atlas-Zabbix)); reduziu em 60% o tempo de abertura de chamados.
+- **Atlas** (nov/2025 a out/2026) — plataforma interna de AIOps que centralizava alertas do Zabbix, automatizava a triagem e acelerava a resposta a incidentes; reduziu em 60% o tempo de abertura de chamados. A ideia foi levada para outro sistema da empresa, que mantenho hoje. Um módulo sanitizado está publicado [aqui](https://github.com/Erickson45/Atlas-Zabbix).
 - **SRE-Copilot** — AIOps Incident Gateway: recebe webhooks do Zabbix/Prometheus e usa RAG + LLM local (Ollama) para sugerir diagnóstico e mitigação. [Repositório](https://github.com/Erickson45/sre-copilot).
 - **Nativy** — tradução simultânea em chamadas de vídeo (WebRTC) usando IA 100% local (Whisper + Ollama). [Repositório](https://github.com/Erickson45/nativy).
 - **RPG IA — Academia Arcana de Elyndor** — RPG em pixel art no navegador para aprender IA (Flask, SQLite, WebSockets, Canvas), com multijogador; ficou no ar em VM Linux própria (Nginx, Gunicorn, Let's Encrypt). [Código](https://github.com/Erickson45/RPG-IA).
@@ -60,7 +60,8 @@ A cada push, o GitHub Actions ([`qualidade.yml`](.github/workflows/qualidade.yml
 │   └── plantao.js            # minigame Plantão no NOC
 ├── img/                      # imagens otimizadas
 ├── .github/                  # pipeline de qualidade e config do Lighthouse
-└── Erickson-Queiroz-Curriculo.pdf
+├── Erickson-Queiroz-Curriculo.pdf   # currículo em português
+└── Erickson-Queiroz-Resume.pdf      # currículo em inglês
 ```
 
 ## Rodando localmente

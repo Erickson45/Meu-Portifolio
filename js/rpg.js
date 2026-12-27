@@ -24,7 +24,7 @@
       }
       if (up && n === items.length && !maxed) {
         maxed = true; xp.classList.remove('up'); void xp.offsetWidth; xp.classList.add('up');
-        if (window.Mascote) { window.Mascote.say('Eita, LEVEL UP! 🎉 Nível 8: Analista de Aplicação e Infraestrutura. Do sertão pro mundo!'); window.Mascote.jump(2); }
+        if (window.Mascote) { window.Mascote.say('Eita, LEVEL UP! 🎉 Nível 9: Analista de Aplicação e Infraestrutura. Do sertão pro mundo!'); window.Mascote.jump(2); }
       }
     };
 

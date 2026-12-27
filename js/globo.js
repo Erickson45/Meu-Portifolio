@@ -238,7 +238,7 @@
     ['O mundo é grande', 'Mas a minha história começa num pontinho verde do interior do Rio Grande do Norte. Fui tentar a vida em São Paulo e voltei. Bora ver de perto?', 'Viajar até lá'],
     ['Torres que avisam sozinhas', 'Na Brisanet, os dados de mais de 4 mil sites 4G/5G ficavam espalhados. Juntei tudo num banco de dados com um script em Python: a rede inteira virou um mapa, e torre com problema passou a avisar o time por e-mail.', 'Chegar em São Miguel'],
     ['São Miguel, minha terra', 'Serra, mandacaru e rede no alpendre. Foi aqui que comecei, no suporte de redes, e foi pra cá que voltei. O céu da cena acompanha o horário daqui.', 'Entrar no escritório'],
-    ['É daqui que eu trabalho', 'Remoto, do interior, cuidando de ambientes com 5 a 7 mil alertas por dia. Nas telas, código em Python e o Atlas separando o que é problema do que é barulho.', 'Voltar pro mundo']
+    ['É daqui que eu trabalho', 'Remoto, do interior, cuidando de ambientes com 5 a 7 mil alertas por dia. Nas telas, código em Python e automação separando o que é problema do que é barulho.', 'Voltar pro mundo']
   ];
   var tabs = box.querySelectorAll('[data-st]'), ttl = $('glt'), txt = $('glp'), nx = $('glnx');
   function goTo(i) {

@@ -17,14 +17,14 @@
 
   /* ---------- abertura animada ---------- */
   var INTRO = [
-    ['$ ', 'kubectl get pods -n atlas'],
+    ['$ ', 'kubectl get pods -n demo'],
     ['', '<span class="d">NAME              READY   STATUS</span>', 1],
-    ['', 'atlas-api-7f9c    <span class="g">1/1     Running</span>', 1],
-    ['', 'atlas-worker-2b   <span class="g">1/1     Running</span>', 1],
-    ['$ ', 'atlas alerts --today'],
+    ['', 'noc-api-7f9c      <span class="g">1/1     Running</span>', 1],
+    ['', 'noc-worker-2b     <span class="g">1/1     Running</span>', 1],
+    ['$ ', 'noc alerts --today'],
     ['<span class="g">✔</span> ', '<span class="v">5.214</span> alertas processados', 1],
     ['<span class="g">✔</span> ', '<span class="v">38</span> incidentes correlacionados', 1],
-    ['<span class="y">⚡</span> ', 'diagnóstico A.I.D.A. em <span class="v">1m52s</span>', 1],
+    ['<span class="y">⚡</span> ', 'diagnóstico com IA em <span class="v">1m52s</span>', 1],
     ['$ ', 'toil --remove'],
     ['<span class="k">→</span> ', '<span class="k">automação aplicada.</span>', 1]
   ];
@@ -74,7 +74,7 @@
     projetos: function () {
       setTimeout(function () { go('projetos'); }, 900);
       return [
-        ['Atlas', 'AIOps interno: 5 mil alertas/dia, −60% no tempo de chamado', 'https://github.com/Erickson45/Atlas-Zabbix'],
+        ['Atlas', 'AIOps interno (até out/2026), −60% no tempo de chamado', 'https://github.com/Erickson45/Atlas-Zabbix'],
         ['SRE-Copilot', 'webhooks do Zabbix + RAG + LLM local', 'https://github.com/Erickson45/sre-copilot'],
         ['Nativy', 'tradução simultânea em vídeo, IA 100% local', 'https://github.com/Erickson45/nativy'],
         ['RPG IA', 'RPG em pixel art pra aprender IA, open source', 'https://github.com/Erickson45/RPG-IA'],
@@ -91,8 +91,8 @@
     },
     carreira: function () {
       setTimeout(function () { go('carreira'); }, 900);
-      return ['Nv.1 Aux. de Suporte Técnico · Brisanet', 'Nv.2 Suporte ao Cliente · Telecárdio', 'Nv.3 Suporte (estágio) · DBcorp', 'Nv.4 Técnico de Suporte · Tivit',
-        'Nv.5 Analista de Suporte (NOC) · MDsystems', 'Nv.6 Analista de Telecom · Brisanet', 'Nv.7 Técnico de Infra · Softplan', '<span class="v">Nv.8 Analista de Aplicação e Infra · Softplan ★</span>']
+      return ['Nv.1 Aux. de Suporte Técnico · Brisanet', 'Nv.2 Suporte ao Cliente · Telecárdio', 'Nv.3 Estágio em Suporte · DBCorp', 'Nv.4 Analista de Suporte Técnico · Stefanini', 'Nv.5 Técnico de Suporte · Tivit',
+        'Nv.6 Analista de Suporte (NOC) · Md Non Stop Business', 'Nv.7 Analista de Telecom · Brisanet', 'Nv.8 Técnico de Infra · Softplan', '<span class="v">Nv.9 Analista de Aplicação e Infra · Softplan ★</span>']
         .map(function (l) { return '<span class="g">▸</span> ' + l; }).join('\n');
     },
     contato: function () {
@@ -163,7 +163,7 @@
     else if (/^rm -r?f/.test(low) || /^sudo rm/.test(low)) { res = '<span class="rd">nope.</span> Aqui tem backup diário e SRE de plantão. 🛡️'; m('Ôxe! rm -rf não, pelo amor! 😱'); }
     else if (/^sudo( |$)/.test(low)) res = '[sudo] senha para visitante: ********\n<span class="g">acesso root concedido</span>… brincadeira 😄 mas tu ganhou um café virtual ☕';
     else if (/^echo /.test(low)) res = esc(cmd.slice(5));
-    else if (/^kubectl get pods/.test(low)) res = '<span class="d">NAME                READY   STATUS    RESTARTS</span>\natlas-api-7f9c      <span class="g">1/1     Running</span>   0\natlas-worker-2b     <span class="g">1/1     Running</span>   0\naida-rag-5d1e       <span class="g">1/1     Running</span>   0\nmini-erickson-8bit  <span class="g">1/1     Running</span>   ∞';
+    else if (/^kubectl get pods/.test(low)) res = '<span class="d">NAME                READY   STATUS    RESTARTS</span>\nnoc-api-7f9c        <span class="g">1/1     Running</span>   0\nnoc-worker-2b       <span class="g">1/1     Running</span>   0\nrag-local-5d1e      <span class="g">1/1     Running</span>   0\nmini-erickson-8bit  <span class="g">1/1     Running</span>   ∞';
     else if (/^kubectl/.test(low)) res = 'tenta: <span class="k">kubectl get pods</span>';
     else if (/^(cd|cat|ls) .*(segredo|secret)/.test(low)) res = '<span class="rd">permissão negada.</span> mas o código Konami funciona… ↑↑↓↓←→←→BA';
     else if (/^(vim|nano|emacs)/.test(low)) res = 'abrindo editor… brincadeira, ninguém sai do vim. 😅';
