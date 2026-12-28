@@ -119,7 +119,7 @@ p{margin:0 0 1em}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--l1);border:1px solid var(--l1);border-radius:var(--r);overflow:hidden}
 .st{background:var(--bg);padding:2rem 1.6rem}
 .st strong{display:block;font-family:var(--h);font-size:clamp(2.1rem,4vw,3.1rem);font-weight:700;line-height:1;letter-spacing:-.04em;margin-bottom:.5rem}
-.st span{color:var(--mu);font-size:.92rem}
+.st>span{color:var(--mu);font-size:.92rem}
 .card{position:relative;border-radius:var(--r);background:var(--s1);border:1px solid var(--l1);padding:2rem;overflow:hidden;transition:border-color .3s,filter .5s,opacity .5s}
 .card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(34,211,238,.13),transparent 45%)}
 .card:hover{border-color:var(--l2)}.card:hover::before{opacity:1}
