@@ -24,7 +24,8 @@ Uma single-page em HTML, CSS e JavaScript puros, sem build e sem framework, chei
 ### Projetos em destaque
 
 - **Atlas** (nov/2025 a out/2026) — plataforma interna de AIOps que centralizava alertas do Zabbix, automatizava a triagem e acelerava a resposta a incidentes; reduziu em 60% o tempo de abertura de chamados. A ideia foi levada para outro sistema da empresa, que mantenho hoje. Um módulo sanitizado está publicado [aqui](https://github.com/Erickson45/Atlas-Zabbix).
-- **SRE-Copilot** — AIOps Incident Gateway: recebe webhooks do Zabbix/Prometheus e usa RAG + LLM local (Ollama) para sugerir diagnóstico e mitigação. [Repositório](https://github.com/Erickson45/sre-copilot).
+- **Leviatã Monitor** (em desenvolvimento, código fechado) — monitoramento de Windows e Linux em português, com agente, alertas em forma de frase, ações, avisos e análise por IA local. [Apresentação](https://github.com/Erickson45/leviata-monitor).
+- **SRE-Copilot** — recebe alertas por webhook, acha o runbook certo (RAG) e explica o problema com IA local (Ollama). Os comandos vêm do runbook; nada é executado sozinho. [Repositório](https://github.com/Erickson45/sre-copilot).
 - **Nativy** — tradução simultânea em chamadas de vídeo (WebRTC) com transcrição e tradução por IA local (Whisper + Ollama). [Repositório](https://github.com/Erickson45/nativy).
 - **RPG IA — Academia Arcana de Elyndor** — RPG em pixel art no navegador para aprender IA (Flask, SQLite, WebSockets, Canvas), com multijogador; ficou no ar em VM Linux própria (Nginx, Gunicorn, Let's Encrypt). [Código](https://github.com/Erickson45/RPG-IA).
 - **PC Estribado** — app desktop open source de manutenção do Windows (limpeza, saúde, drivers e atualizações) com atualização verificada por SHA-256. [Repositório](https://github.com/Erickson45/pc-estribado).

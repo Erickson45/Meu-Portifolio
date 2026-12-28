@@ -6,7 +6,7 @@
 <title>Erickson Queiroz · Automação, Infra e IA</title>
 <meta name="description" content="Automação de infraestrutura e monitoramento com Python, Zabbix, Kubernetes e IA local. DevOps e SRE em ambientes críticos.">
 <meta property="og:title" content="Erickson Queiroz · Automação, Infra e IA">
-<meta property="og:description" content="Automação, observabilidade e IA local em ambientes críticos. Criador do Atlas, do SRE-Copilot e do RPG IA.">
+<meta property="og:description" content="Automação, observabilidade e IA local em ambientes críticos. Criador do Atlas, do Leviatã, do SRE-Copilot e do RPG IA.">
 <meta property="og:image" content="https://erickson45.github.io/Meu-Portifolio/img/capa.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -169,6 +169,8 @@ figure{margin:0}
 .card:hover .shot img{transform:scale(1.04)}
 .p1{grid-column:span 4}.p2{grid-column:span 2}
 .p1 .shot{aspect-ratio:21/9}
+.pg .lv{grid-column:span 6;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.lv .shot{aspect-ratio:auto;border-bottom:0;border-right:1px solid var(--l1)}.lv .shot img{object-position:left top}.lv .bd{justify-content:center}
+@media (max-width:1000px){.pg .lv{grid-template-columns:minmax(0,1fr)}.lv .shot{aspect-ratio:16/10;border-right:0;border-bottom:1px solid var(--l1)}}
 .pj{grid-column:span 3;align-self:start}
 .pj .shot{aspect-ratio:2/1;background:#070418}
 .pj .shot.txt{display:grid;place-items:center;background:radial-gradient(circle at 30% 20%,rgba(34,211,238,.22),transparent 55%),radial-gradient(circle at 80% 90%,rgba(139,92,246,.3),transparent 55%),#0A1020}
@@ -514,7 +516,7 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
       </article>
       <article class="card p2 rv" style="--d:.08s" data-m="O SRE-Copilot é open source. Pode olhar o código sem vergonha!">
         <div class="bd"><p class="lab">Open source</p><h3>SRE-Copilot</h3><p class="big gt">AIOps</p>
-        <p>Middleware que recebe webhooks do Zabbix/Prometheus, cruza o alerta com runbooks via RAG e usa um LLM local (Ollama) para entregar causa provável e mitigação no chat. CI/CD com lint, testes, build e smoke test.</p>
+        <p>Recebe o alerta por webhook, acha o runbook certo com RAG e explica o problema com IA local (Ollama). Os comandos vêm do runbook, e nada é executado sozinho. CI/CD com lint, testes, build e smoke test.</p>
         <div class="tags"><span>Flask</span><span>Ollama</span><span>Docker Compose</span><span>GitHub Actions</span></div>
         <a class="lk" href="https://github.com/Erickson45/sre-copilot" target="_blank" rel="noopener">Ver código →</a></div>
       </article>
@@ -537,6 +539,14 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
         </div>
         <p class="fxl"><i style="background:#F87171"></i>alerta bruto <i style="background:#C4B5FD"></i>dados <i style="background:#22D3EE"></i>incidente correlacionado <i style="background:#34D399"></i>diagnóstico pronto</p>
         <div class="fxd" id="fxd" aria-live="polite"></div>
+      </article>
+      <article class="card lv rv" data-m="Esse é o Leviatã, meu projeto do momento. Um dragão tomando conta das máquinas! 🐉">
+        <div class="shot"><img src="img/leviata.jpg" alt="Tela inicial do Leviatã Monitor, com o resumo de alertas do dia" width="1280" height="800" loading="lazy"></div>
+        <div class="bd"><p class="lab">Em desenvolvimento · código fechado</p><h3>Leviatã Monitor — monitoramento sem complicação</h3>
+        <p>Um painel em português para cuidar de computadores e servidores: instale o agente, digite um código e configure o resto por lá.</p>
+        <p>Junta em um lugar só o monitoramento de Windows e Linux, os alertas em forma de frase, o acesso remoto, as ações na máquina e os avisos por webhook, Telegram e e-mail. Com o SRE-Copilot, uma IA local explica cada alerta.</p>
+        <div class="tags"><span>Python / Flask</span><span>JavaScript</span><span>Windows / Linux</span><span>SSH</span><span>SQLite</span><span>Ollama</span></div>
+        <a class="lk" href="https://github.com/Erickson45/leviata-monitor" target="_blank" rel="noopener">Conhecer o projeto →</a></div>
       </article>
       <article class="card pj rv" data-m="Esse RPG fui eu que fiz! Cada monstro é uma pergunta de IA. 🐉">
         <div class="shot"><img src="img/rpg-ia.png" alt="Capa do RPG IA: Academia Arcana de Elyndor, com guerreiro, mago e arqueira em pixel art" width="1200" height="630" loading="lazy"></div>

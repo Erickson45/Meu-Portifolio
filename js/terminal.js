@@ -76,6 +76,7 @@
       return [
         ['Atlas', 'AIOps interno (até out/2026), −60% no tempo de chamado', 'https://github.com/Erickson45/Atlas-Zabbix'],
         ['SRE-Copilot', 'webhooks do Zabbix + RAG + LLM local', 'https://github.com/Erickson45/sre-copilot'],
+        ['Leviatã', 'monitoramento com IA local, em desenvolvimento', 'https://github.com/Erickson45/leviata-monitor'],
         ['Nativy', 'tradução simultânea em vídeo com IA local', 'https://github.com/Erickson45/nativy'],
         ['RPG IA', 'RPG em pixel art pra aprender IA, open source', 'https://github.com/Erickson45/RPG-IA'],
         ['PC Estribado', 'manutenção do Windows numa janela só, open source', 'https://github.com/Erickson45/pc-estribado'],
