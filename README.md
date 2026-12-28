@@ -14,6 +14,7 @@ Uma single-page em HTML, CSS e JavaScript puros, sem build e sem framework, chei
 - **Terminal de verdade** no topo: `help`, `whoami`, `projetos`, `neofetch`, `curriculo`, `plantao`… e alguns comandos escondidos.
 - **Mini-Erickson**: um mascote em pixel art com sotaque potiguar, desenhado 100% por código. Anda pelo rodapé conforme a rolagem, fala em balões que saem da cabeça dele (com efeito de digitação), comenta os cards em que o mouse passa, segue o cursor com os olhos, pula no clique, dança forró no duplo clique, pode ser arrastado e cochila se a página fica parada.
 - **Navegação lateral** por seções (telas largas) e seções numeradas com o mesmo padrão visual.
+- **Minha história em 8 cenas**: do primeiro emprego até hoje, em pixel art, com botões, setas do teclado ou arrastando.
 - **Carreira em modo RPG**: cada emprego é um nível, com barra de XP que enche na rolagem e LEVEL UP no cargo atual.
 - **Atlas ao vivo**: simulação com dados inventados. O visitante derruba um servidor, os alertas voam para o Atlas, viram um incidente só, e a A.I.D.A. mostra a causa e a correção (também pelo comando `caos` no terminal).
 - **Diagrama interativo do Atlas**: a arquitetura dele enquanto esteve no ar, com alertas correndo do Zabbix até o NOC; clicando em cada componente aparece como ele funcionava por dentro, incluindo a pipeline RAG da A.I.D.A. (sinônimos → busca vetorial → re-ranking → LLM local).
@@ -56,6 +57,7 @@ A cada push, o GitHub Actions ([`qualidade.yml`](.github/workflows/qualidade.yml
 ├── js/
 │   ├── terminal.js           # terminal interativo
 │   ├── mascote.js            # mini-Erickson em pixel art
+│   ├── historia.js           # minha história em 8 cenas de pixel art
 │   ├── rpg.js                # carreira com XP e conquistas
 │   ├── fluxo.js              # diagrama animado do Atlas
 │   └── plantao.js            # minigame Plantão no NOC

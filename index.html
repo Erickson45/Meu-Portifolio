@@ -361,6 +361,21 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
 @media (max-width:980px){.lang{margin-left:auto;margin-right:.3rem}.lang button{min-width:36px;min-height:36px}.tog{display:block}.nav{position:fixed;inset:72px 0 auto;flex-direction:column;align-items:stretch;gap:0;padding:.6rem 16px 1.2rem;background:rgba(7,11,20,.97);border-bottom:1px solid var(--l1);opacity:0;pointer-events:none;transform:translateY(-12px);transition:opacity .25s,transform .25s}.nav.open{opacity:1;pointer-events:auto;transform:none}.nav a:not(.btn){padding:.9rem 0;border-bottom:1px solid var(--l1);color:var(--tx)}.nav .btn{margin-top:1rem}.top.mo{background:rgba(7,11,20,.97)}.tog[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}.tog[aria-expanded="true"] span:nth-child(2){opacity:0}.tog[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}}
 @media (max-width:760px){.pj{grid-column:span 6}}
 @media (max-width:760px){.hero{min-height:auto;padding-top:110px}.cta .btn{width:100%}.chip{display:none}.tout{font-size:.74rem;height:250px;padding:1rem 1rem .3rem}.tin{padding:.2rem 1rem 1rem;font-size:.74rem}.tin input{font-size:16px}.st{padding:1.4rem 1.1rem}.tk,.ce,.sk{grid-template-columns:1fr}.tk .t1{grid-column:auto}.tl{padding-left:2rem}.tl li::before{left:calc(-2rem + 3px)}.xp{top:80px;gap:.7rem;padding:.6rem .75rem}.xpn{width:44px;height:44px;font-size:1.1rem}.xpp{display:none}.fx{padding:1.3rem}.flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem 1.1rem}.nd[data-node=zbx]{grid-area:1/1}.nd[data-node=live]{grid-area:1/2}.nd[data-node=api]{grid-area:2/1}.nd[data-node=pg]{grid-area:2/2}.nd[data-node=cel]{grid-area:3/1}.nd[data-node=teams]{grid-area:3/2}.nd[data-node=aida]{grid-area:4/1}.nd[data-node=plan]{grid-area:4/2}.nd[data-node=noc]{grid-area:5/1}.rag{grid-template-columns:1fr 1fr}.fxd{padding:1.1rem}.ghud{gap:.4rem 1rem;padding:.75rem 1rem;font-size:.74rem}.ghud .btn{margin-left:0}#gcv{height:420px}.bubi{max-width:220px;font-size:.8rem}}
+/* minha história em cenas */
+.hs{border:1px solid var(--l1);border-radius:20px;overflow:hidden;background:var(--s1)}
+.hs canvas{display:block;width:100%;height:420px;image-rendering:pixelated;touch-action:pan-y;transition:opacity .2s}
+.hs.tr canvas,.hs.tr .hsx{opacity:0}
+.hsb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1rem 2.4rem;align-items:end;padding:1.7rem 2rem 1.8rem;border-top:1px solid var(--l1);background:#0A1020}
+.hsx{min-height:11.4rem;transition:opacity .2s}
+.hsx .hsl{font-family:var(--m);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--cy);margin:0 0 .55rem}
+.hsx h3{font-size:clamp(1.4rem,2.4vw,1.85rem);margin-bottom:.6rem}.hsx p{margin:0;color:var(--mu);max-width:46rem}
+.hsx .ap{margin-top:.9rem;color:var(--tx)}.hsx .ap b{font-weight:600}.hsx .ap span{color:var(--cy);font-family:var(--m);font-size:.8rem;font-weight:500;margin-right:.5rem}
+.hsn{display:flex;gap:.6rem}
+.hst{grid-column:1/-1;display:grid;grid-template-columns:repeat(8,1fr);gap:.5rem;margin:0;padding:0;list-style:none}
+.hst button{display:block;width:100%;padding:.75rem 0 .2rem;border:0;background:none;cursor:pointer;color:var(--di);font:500 .74rem var(--m);text-align:left;position:relative}
+.hst button::before{content:"";position:absolute;inset:.2rem 0 auto;height:4px;border-radius:4px;background:var(--l2)}
+.hst .ok button::before{background:var(--grad)}.hst [aria-current]{color:var(--tx)}
+@media (max-width:760px){.hs canvas{height:280px}.hsb{grid-template-columns:minmax(0,1fr);padding:1.3rem 1.2rem 1.4rem}.hsx{min-height:20rem}.hsn .btn{flex:1}.hst button span{display:none}.hst button{min-height:32px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -439,6 +454,20 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
       <p class="rv">Comecei no suporte técnico e no monitoramento de grandes redes, onde aprendi como a infraestrutura se comporta quando tudo dá errado e a manter a calma em incidentes críticos.</p>
       <p class="rv">Com o tempo, desenvolvi uma obsessão por eliminar o trabalho manual (<strong>toil</strong>). Hoje crio automações e práticas de observabilidade, uso engenharia de software e <strong>IA local</strong> para orquestrar ferramentas e garantir estabilidade operacional em larga escala.</p>
       <p class="rv">Meu trabalho mais conhecido é o <strong>Atlas</strong>, uma plataforma de AIOps usada por 20 analistas, que processava ~5 mil alertas por dia e reduziu em 60% o tempo de abertura de chamados. Em outubro de 2026 a ideia foi levada para outro sistema da empresa, que mantenho hoje.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="historia">
+  <div class="c">
+    <div class="hd"><p class="ey rv">Minha história</p><h2 class="rv">Da bandeja <span class="gt">à automação</span></h2><p class="lead rv">O que não cabe no currículo, em 8 cenas.</p></div>
+    <div class="hs rv" id="hs">
+      <canvas id="hsc" role="img" aria-label="Erickson acenando em frente a uma casa de São Miguel, com serra, mandacaru e uma torre de rede"></canvas>
+      <div class="hsb">
+        <div class="hsx" id="hsx" aria-live="polite"><p class="hsl"><span>Cena 1 de 8</span> · <span>São Miguel, RN</span></p><h3>Quando a internet caía, era comigo</h3><p class="tx">Meu primeiro emprego foi no suporte técnico da Brisanet, no interior do Rio Grande do Norte. Foi ali que comecei na TI.</p><p class="ap"><span>APRENDI</span><b>manter a calma quando tudo dá errado.</b></p></div>
+        <div class="hsn"><button class="btn gh" id="hsa" type="button" disabled>← Voltar</button><button class="btn" id="hsp" type="button">Próxima →</button></div>
+        <ol class="hst" id="hst"></ol>
+      </div>
     </div>
   </div>
 </section>
@@ -752,5 +781,6 @@ main .sec .ey::before{counter-increment:sec;content:counter(sec,decimal-leading-
 <script src="js/aovivo.js" defer></script>
 <script src="js/plantao.js" defer></script>
 <script src="js/globo.js" defer></script>
+<script src="js/historia.js" defer></script>
 </body>
 </html>
